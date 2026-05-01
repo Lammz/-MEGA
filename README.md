@@ -1,0 +1,2 @@
+# -MEGA
+Binance list $MEGA
